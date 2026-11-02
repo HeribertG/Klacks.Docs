@@ -17,9 +17,13 @@ Bezieht sich auf eine oder mehrere versiegelte Bestellungen (SealedOrder). Der E
 | XML | Strukturiert, für Systemintegration |
 | DATEV | Deutsche Buchhaltung (Buchungsstapel) |
 | BMD | Österreichische Buchhaltung |
+| Banana | Schweizer Buchhaltung (Buchungsimport, Textdatei mit Spaltenüberschriften) |
+| Weitere | SIE 4B (Schweden), OMEGA (Slowakei), PANTHEON (Kroatien/Slowenien), MOVEIN (Israel), Zoho Books (VAE) |
 
 ### Mitarbeiterstunden-Export ("Employee")
-Stunden/Spesen/Pausen pro Mitarbeiter für einen Zeitraum, unabhängig von einzelnen Bestellungen. Für Lohn-Exporte zusätzlich länderspezifische Formate wählbar (z.B. AbaConnect für die Schweiz, PAXml/SIE4B für Schweden, POHODA für Tschechien, BrightPay für Irland/UK, DATEV-LuG für Deutschland, und weitere).
+Stunden/Spesen/Pausen pro Mitarbeiter für einen Zeitraum, unabhängig von einzelnen Bestellungen. Für Lohn-Exporte zusätzlich länderspezifische Formate wählbar (z.B. AbaConnect und KLARA für die Schweiz, PAXml für Schweden, POHODA für Tschechien, BrightPay für Irland/UK, DATEV-LuG für Deutschland, Merit Palk für Estland, WinMENTOR für Rumänien, Logo Bordro für die Türkei, und weitere).
+
+KLARA bietet keinen Dateiimport für Lohndaten. Der KLARA-Export ist deshalb eine Liste je Mitarbeiter, Monat und Lohnart, deren Werte in KLARA übertragen werden.
 
 ## Format-Verwaltung
 Welche zusätzlichen Formate sichtbar sind, legt ein Administrator zentral fest (Settings). CSV/JSON/XML für Bestellungen sind immer verfügbar; alle anderen Formate müssen freigeschaltet werden.
